@@ -1,0 +1,4 @@
+A triangle has three sides and three angles.
+A circle has no corners or edges.
+Numbers can be added, subtracted, multiplied, and divided.
+Prime numbers have exactly two factors.
